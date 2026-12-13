@@ -78,4 +78,4 @@ Exploratory Data Analysis helped understand the Titanic dataset through statisti
 ## Author
 **Nandini Pandigunta**
 
-GitHub: https://github.com/pandiguntanandinireddy12
+GitHub: https://github.com/nandini1433

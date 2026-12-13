@@ -1,4 +1,4 @@
-Exploratory Data Analysis (EDA) – Titanic Dataset
+## Exploratory Data Analysis (EDA) – Titanic Dataset
 
 ## Project Overview
 This project focuses on performing Exploratory Data Analysis (EDA) on the Titanic dataset using Python. The main objective is to understand the dataset, identify patterns and trends, explore relationships between features, and detect potential anomalies through data visualization and statistical analysis.
